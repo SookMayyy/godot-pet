@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ciiyr5ewi2r8j"]
+
+[ext_resource type="PackedScene" uid="uid://c6lcnhwv36f61" path="res://scenes/Cat.tscn" id="1_elqb8"]
+[ext_resource type="Script" uid="uid://bgywybb1caak7" path="res://scripts/main.gd" id="1_rvslj"]
+[ext_resource type="Script" uid="uid://dt7tsu2r7xr6f" path="res://scripts/widget_window.gd" id="3_0bbpv"]
+
+[sub_resource type="Environment" id="Environment_j6oin"]
+ambient_light_source = 2
+ambient_light_color = Color(0.9098039, 0.9411765, 1, 1)
+ambient_light_energy = 0.35
+tonemap_mode = 2
+
+[node name="Main" type="Node3D" unique_id=1107302018]
+script = ExtResource("1_rvslj")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1927388132]
+environment = SubResource("Environment_j6oin")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=419620035]
+transform = Transform3D(0.8660254, -0.0868241, 0.4924039, 0, 0.9848078, 0.17364818, -0.5, -0.15038374, 0.85286856, 1.0279844, 1.4453117, 2.1471765)
+fov = 61.3105
+
+[node name="KeyLight" type="DirectionalLight3D" parent="." unique_id=1589460808]
+transform = Transform3D(0.90630776, -0.27165377, 0.3237444, 0, 0.76604444, 0.6427876, -0.42261827, -0.58256334, 0.69427204, 0, 0, 0)
+light_energy = 0.8
+shadow_enabled = true
+
+[node name="FillLight" type="DirectionalLight3D" parent="." unique_id=2040662104]
+transform = Transform3D(0.81915206, 0.09960051, -0.56486255, 0, 0.9848077, 0.17364818, 0.57357645, -0.14224426, 0.80670726, 0, 0, 0)
+light_color = Color(0.8627451, 0.92156863, 1, 1)
+light_energy = 0.25
+
+[node name="Cat" parent="." unique_id=615717504 instance=ExtResource("1_elqb8")]
+
+[node name="WidgetWindow" type="Node" parent="." unique_id=608662711]
+script = ExtResource("3_0bbpv")

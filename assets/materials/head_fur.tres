@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d4idiev4tk3g5"]
+
+[ext_resource type="Shader" uid="uid://deik7kft5c56b" path="res://assets/materials/head_fur.gdshader" id="1_c35wo"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_c35wo")
+shader_parameter/white_color = Color(0.95, 0.95, 0.97, 1)
+shader_parameter/blue_color = Color(0.36, 0.66, 0.9, 1)
+shader_parameter/part_height = 0.55
+shader_parameter/part_slope = 1.0
+shader_parameter/min_height = 0.1

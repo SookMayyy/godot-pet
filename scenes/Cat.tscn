@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c6lcnhwv36f61"]
+
+[ext_resource type="Script" uid="uid://nhpd5anicth" path="res://scripts/cat.gd" id="1_vrvyk"]
+[ext_resource type="PackedScene" uid="uid://dbuktevi3grch" path="res://assets/models/hachiware/scene.gltf" id="2_2olvd"]
+[ext_resource type="Script" uid="uid://xo3tbl7ds5o8" path="res://scripts/pet_keyboard.gd" id="3_spuq0"]
+
+[node name="Cat" type="Node3D" unique_id=615717504 node_paths=PackedStringArray("keyboard", "model")]
+script = ExtResource("1_vrvyk")
+keyboard = NodePath("Keyboard")
+model = NodePath("Model")
+shoulder_left = Vector3(-0.8, 1, 1)
+shoulder_right = Vector3(0.8, 1, 1)
+arm_length = 0.3
+arm_radius = 0.3
+
+[node name="Model" parent="." unique_id=1816675180 instance=ExtResource("2_2olvd")]
+transform = Transform3D(0.208, 0, 0, 0, 0.208, 0, 0, 0, 0.208, 0, 0.92, 0)
+
+[node name="Keyboard" type="Node3D" parent="." unique_id=965545532]
+transform = Transform3D(-1.2, 0, -1.8119498e-07, 0, 1.2, 0, 1.8119498e-07, 0, -1.2, 0.04005003, 0.5212973, 0.74161685)
+script = ExtResource("3_spuq0")
+
+[node name="ShoulderLeft" type="Marker3D" parent="." unique_id=1242577760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54, 0.513, 0)
+
+[node name="HandLeft" type="Marker3D" parent="." unique_id=1608232856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.69, 0.366, -0.08)
+
+[node name="ShoulderRight" type="Marker3D" parent="." unique_id=290559052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54238117, 0.51280856, -0.00073742867)
+
+[node name="HandRight" type="Marker3D" parent="." unique_id=1383451785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.69501376, 0.36605132, -0.0805414)

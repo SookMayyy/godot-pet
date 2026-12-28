@@ -1,0 +1,11 @@
+Model Information:
+* title:	Hachiware
+* source:	https://sketchfab.com/3d-models/hachiware-543f26d194254b5cbcdc38d9c5c877f7
+* author:	Yoshi.Hatsu (https://sketchfab.com/Yoshi.Hatsu)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Hachiware" (https://sketchfab.com/3d-models/hachiware-543f26d194254b5cbcdc38d9c5c877f7) by Yoshi.Hatsu (https://sketchfab.com/Yoshi.Hatsu) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
